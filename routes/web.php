@@ -11,6 +11,9 @@ Route::get('/locale/{locale}', function (string $locale) {
     return redirect()->back();
 })->name('locale.switch');
 
+Route::get('/', [App\Http\Controllers\CategoryController::class, 'index'])
+    ->name('home');
+
 Route::get('/latest', [App\Http\Controllers\ListController::class, 'latest'])
     ->name('latest');
 
