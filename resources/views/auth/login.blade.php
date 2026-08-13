@@ -20,10 +20,10 @@
             @csrf
 
             <div class="floating-group">
-                <input id="email" type="email" name="email" value="{{ old('email') }}"
+                <input id="email" type="text" name="email" value="{{ old('email') }}"
                        class="floating-input @error('email') floating-input--error @enderror"
-                       placeholder=" " required autocomplete="email" autofocus>
-                <label for="email" class="floating-label">{{ __('Email') }}</label>
+                       placeholder=" " required autocomplete="username" autofocus>
+                <label for="email" class="floating-label">{{ __('Email or username') }}</label>
                 @error('email')
                     <p class="form-error">{{ $message }}</p>
                 @enderror
