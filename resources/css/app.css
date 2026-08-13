@@ -1808,6 +1808,10 @@ a:hover {
     justify-content: center;
 }
 
+.header-notification-badge[hidden] {
+    display: none;
+}
+
 /* ========== Notifications List ========== */
 .notifications-list {
     display: flex;
