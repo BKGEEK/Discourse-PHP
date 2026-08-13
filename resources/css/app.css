@@ -1353,6 +1353,10 @@ a:hover {
     outline-offset: 2px;
 }
 
+.btn[hidden] {
+    display: none;
+}
+
 .btn--primary {
     background: var(--color-primary);
     color: white;
@@ -2327,6 +2331,10 @@ a:hover {
     padding: 20px 0;
     color: var(--color-text-muted);
     font-size: 0.85rem;
+}
+
+.infinite-scroll-end[hidden] {
+    display: none;
 }
 
 .spinner {
