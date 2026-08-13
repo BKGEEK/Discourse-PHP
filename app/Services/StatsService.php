@@ -21,8 +21,9 @@ class StatsService
 
     public function trackVisit(int $userId): void
     {
+        $today = now()->format('Y-m-d');
         $created = UserVisit::firstOrCreate(
-            ['user_id' => $userId, 'visited_at' => now()->toDateString()]
+            ['user_id' => $userId, 'visited_at' => $today]
         )->wasRecentlyCreated;
 
         UserSession::updateOrCreate(
